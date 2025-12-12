@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>John Doe</title>
+
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-custom shadow-sm">
+    <a class="navbar-brand font-weight-bold" href="./index.html">John Doe Web Portfolio</a>
+  </nav>
+
+  <header class="hero-section text-center text-white py-5">
+    <img src="./images/headshot.jpeg" alt="John Doe Headshot" class="rounded-circle headshot mb-4">
+    <h1 class="display-4 font-weight-bold">Welcome in! I'm John Doe.</h1>
+    <p class="lead">
+      Take a look into the collection of projects I have built while developing my skills in design and technology.
+    </p>
+
+    <a href="./pdf/cogs%203%20resume.pdf" class="btn btn-outline-light btn-lg mt-3">
+      View My Resume
+    </a>
+  </header>
+
+  <section class="container py-5 section-light">
+    <h2 class="text-center mb-4 text-custom font-weight-bold">My Style</h2>
+    <p class="lead text-center mx-auto" style="max-width: 800px;">
+      I focus on creating clear, organized, and usable web pages. My goal is to make projects that are both visually
+      appealing and practical for all users.
+    </p>
+  </section>
+
+  <section class="container py-5 section-light">
+    <h2 class="text-center mb-4 text-custom font-weight-bold">Professional Highlights</h2>
+
+    <div class="row">
+
+      <div class="col-md-4 mb-4">
+        <div class="card project-card h-100">
+          <div class="card-body">
+            <h5 class="card-title font-weight-bold">HTML Basics</h5>
+            <p class="card-text">Built a basic HTML page with headings, paragraphs, and lists.</p>
+            <a data-file="CannataLab1PartA.html" class="btn btn-custom btn-block project-link">View Project</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card project-card h-100">
+          <div class="card-body">
+            <h5 class="card-title font-weight-bold">HTML Styling</h5>
+            <p class="card-text">Expanded structure and improved readability with styling choices.</p>
+            <a data-file="CannataLab1PartB.html" class="btn btn-custom btn-block project-link">View Project</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card project-card h-100">
+          <div class="card-body">
+            <h5 class="card-title font-weight-bold">Recipe Page</h5>
+            <p class="card-text">Created a recipe page with lists, directions, and an image.</p>
+            <a data-file="CannataLab1PartC.html" class="btn btn-custom btn-block project-link">View Project</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 mb-4">
+        <div class="card project-card h-100">
+          <div class="card-body">
+            <h5 class="card-title font-weight-bold">Dice Game (JavaScript)</h5>
+            <p class="card-text">Interactive dice game using JavaScript logic and random dice rolls.</p>
+            <a data-file="dice.html" class="btn btn-custom btn-block project-link">View Project</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 mb-4">
+        <div class="card project-card h-100">
+          <div class="card-body">
+            <h5 class="card-title font-weight-bold">Bootstrap StudyBuddy</h5>
+            <p class="card-text">Responsive webpage using Bootstrap layout and components.</p>
+            <a data-file="studybuddy.html" class="btn btn-custom btn-block project-link">View Project</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-12 mb-4">
+        <div class="card project-card h-100">
+          <div class="card-body">
+            <h5 class="card-title font-weight-bold">Wedding Table Planner</h5>
+            <p class="card-text">Prompts for guests/tables and calculates an even distribution.</p>
+            <a data-file="weddingplanner.html" class="btn btn-custom btn-block project-link">View Project</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="text-center text-white py-4 navbar-custom">
+    <p class="mb-1 font-weight-bold">John Doe</p>
+    <p class="mb-1"><i class="fas fa-envelope"></i> john.doe@example.com</p>
+    <p class="mb-1"><i class="fas fa-phone"></i> 123-456-7890</p>
+  </footer>
+
+  <script>
+    // If index.html is INSIDE assignments/, links should be "./file.html"
+    // If index.html is in ROOT, links should be "./assignments/file.html"
+    const inAssignments = window.location.pathname.toLowerCase().includes("/assignments/");
+    const prefix = inAssignments ? "./" : "./assignments/";
+
+    document.querySelectorAll(".project-link").forEach(a => {
+      const file = a.getAttribute("data-file");
+      a.setAttribute("href", prefix + file);
+    });
+  </script>
+
+</body>
+</html>

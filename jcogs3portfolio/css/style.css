@@ -1,0 +1,27 @@
+body {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  background-color: #f9f9f9;
+}
+
+.navbar-custom {
+  background-color: #111;
+}
+
+.hero-section {
+  background: linear-gradient(135deg, #ae5dd6, #d4a1db);
+}
+
+.headshot {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border: 4px solid rgba(255, 255, 255, 0.25);
+}
+
+.section-light {
+  background: #fff;
+}
+
+.text-custom {
+  color: #111;
+} change the style font in a simple fbasic format
